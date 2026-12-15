@@ -1,0 +1,13 @@
+=== PARSED TRANSACTIONS ===
+1. [EXPENSE] | Amount:   50.00 USD (  4,350.00 KGS) | Note: lunch
+2. [EXPENSE] | Amount:   50.00 USD (  4,350.00 KGS) | Note: Lunch
+3. [INCOME]  | Amount:  100.00 USD (  8,700.00 KGS) | Note: gift
+4. [INCOME]  | Amount:  100.00 USD (  8,700.00 KGS) | Note: Gift
+5. [EXPENSE] | Amount:   20.00 EUR (  1,900.00 KGS) | Note: museum ticket
+6. [EXPENSE] | Amount:   20.00 EUR (  1,900.00 KGS) | Note: museum ticket
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:    17,400.00 KGS
+Total Outcome:   12,500.00 KGS
+Net Balance:     +4,900.00 KGS
+Skipped/Flagged Entries: 0

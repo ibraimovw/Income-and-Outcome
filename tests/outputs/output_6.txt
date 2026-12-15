@@ -1,0 +1,11 @@
+=== PARSED TRANSACTIONS ===
+1. [INCOME]  | Amount:  500.00 USD ( 43,500.00 KGS) | Note: Web project
+2. [EXPENSE] | Amount: 1200.00 KGS (  1,200.00 KGS) | Note: Taxi home
+3. [INCOME]  | Amount:  150.00 EUR ( 14,250.00 KGS) | Note: Consulting
+4. [EXPENSE] | Amount:  450.00 RUB (    450.00 KGS) | Note: Books
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:    57,750.00 KGS
+Total Outcome:    1,650.00 KGS
+Net Balance:    +56,100.00 KGS
+Skipped/Flagged Entries: 0

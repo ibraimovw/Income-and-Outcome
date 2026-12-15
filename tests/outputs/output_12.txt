@@ -1,0 +1,14 @@
+=== PARSED TRANSACTIONS ===
+1. [INCOME]  | Amount:  750.00 USD ( 65,250.00 KGS) | Note: salary from IT studio
+2. [EXPENSE] | Amount: 1500.00 KGS (  1,500.00 KGS) | Note: gym membership
+3. [INCOME]  | Amount:   50.00 EUR (  4,750.00 KGS) | Note: Bonus from client
+4. [EXPENSE] | Amount:  250.00 RUB (    250.00 KGS) | Note: metro card
+5. [EXPENSE] | Amount:  800.00 KGS (    800.00 KGS) | Note: cinema tickets
+6. [INCOME]  | Amount:  300.00 USD ( 26,100.00 KGS) | Note: Uncategorized
+7. [UNKNOWN] | Amount:  450.00 ??? (   INVALID    ) | Note: Transfer [Warning: Missing currency & type]
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:    96,100.00 KGS
+Total Outcome:    2,550.00 KGS
+Net Balance:    +93,550.00 KGS
+Skipped/Flagged Entries: 1

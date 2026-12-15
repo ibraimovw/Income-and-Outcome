@@ -1,0 +1,8 @@
+=== PARSED TRANSACTIONS ===
+(No transactions found)
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:         0.00 KGS
+Total Outcome:        0.00 KGS
+Net Balance:         +0.00 KGS
+Skipped/Flagged Entries: 0

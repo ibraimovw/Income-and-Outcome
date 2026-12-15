@@ -1,0 +1,11 @@
+=== PARSED TRANSACTIONS ===
+1. [EXPENSE] | Amount:    0.00 ??? (   INVALID    ) | Note: zero amount test [Warning: Missing or invalid amount]
+2. [INCOME]  | Amount:    0.00 ??? (   INVALID    ) | Note: abc broken number [Warning: Missing or invalid amount]
+3. [EXPENSE] | Amount:    0.00 ??? (   INVALID    ) | Note: double minus error [Warning: Missing or invalid amount]
+4. [INCOME]  | Amount:  100.00 USD (  8,700.00 KGS) | Note: valid entry
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:     8,700.00 KGS
+Total Outcome:        0.00 KGS
+Net Balance:     +8,700.00 KGS
+Skipped/Flagged Entries: 3

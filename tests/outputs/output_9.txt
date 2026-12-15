@@ -1,0 +1,10 @@
+=== PARSED TRANSACTIONS ===
+1. [INCOME]  | Amount:  100.00 USD (  8,700.00 KGS) | Note: allowance
+2. [EXPENSE] | Amount:  200.00 EUR ( 19,000.00 KGS) | Note: winter jacket
+3. [EXPENSE] | Amount: 4500.00 KGS (  4,500.00 KGS) | Note: laptop repair
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:     8,700.00 KGS
+Total Outcome:   23,500.00 KGS
+Net Balance:    -14,800.00 KGS
+Skipped/Flagged Entries: 0

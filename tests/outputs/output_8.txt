@@ -1,0 +1,10 @@
+=== PARSED TRANSACTIONS ===
+1. [INCOME]  | Amount:  400.00 USD ( 34,800.00 KGS) | Note: part time job
+2. [EXPENSE] | Amount:  250.00 KGS (    250.00 KGS) | Note: lunch
+3. [EXPENSE] | Amount:    3.00 USD (    261.00 KGS) | Note: Coffee
+
+=== FINANCIAL SUMMARY (Base: KGS) ===
+Total Income:    34,800.00 KGS
+Total Outcome:      511.00 KGS
+Net Balance:    +34,289.00 KGS
+Skipped/Flagged Entries: 0

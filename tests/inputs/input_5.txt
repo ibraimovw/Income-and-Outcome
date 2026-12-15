@@ -1,0 +1,4 @@
+Transfer 100
+200 USD dinner with friends
+Paid 500 lunch at cafe
+Just some random text without numbers

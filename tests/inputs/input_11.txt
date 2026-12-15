@@ -1,0 +1,4 @@
+Paid 0 USD zero amount test
+Received abc EUR broken number
+Paid --50$ double minus error
+Received +100 USD valid entry

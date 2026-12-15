@@ -1,0 +1,8 @@
+# Budget log for December 2026
+# Empty lines below should be ignored
+
+Received +400 USD part time job
+
+# Daily expenses
+Paid 250 KGS for lunch
+Coffee -3.00$
