@@ -4,8 +4,8 @@
 ![Type](https://img.shields.io/badge/Project-Backend%20Only-blue)
 ![Tests](https://img.shields.io/badge/Tests-12%20Passed-brightgreen)
 
-> **Presentation Slides:** [Link to Presentation (Google Slides / PDF)](https://example.com/presentation-link)  
-> **Demo Video:** [Link to Video Walkthrough (YouTube / Google Drive)](https://example.com/demo-video-link)
+> **Presentation Slides:** [Link to Presentation ()  
+> **Demo Video:** [Link to Video Walkthrough ()
 
 ---
 
@@ -163,13 +163,3 @@ All 12 test cases are stored in `tests/inputs/input_X.txt` with matching verifie
 | 10 | `input_10.txt` | `output_10.txt` | Edge case: file with only comments and empty lines |
 | 11 | `input_11.txt` | `output_11.txt` | Edge case: zero amount, non-numeric string (`abc`), double minus (`--50$`) |
 | 12 | `input_12.txt` | `output_12.txt` | Full mixed batch with all 4 currencies and Russian/English notes |
-
----
-
-## 8. Screenshots
-
-### Sample Execution & Output (`input_1.txt` -> `output_1.txt`)
-![Sample Output](docs/screenshots/sample_output.png)
-
-### Test Suite Verification (12/12 Passed)
-![Test Suite Results](docs/screenshots/test_results.png)
